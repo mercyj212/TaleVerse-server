@@ -12,11 +12,11 @@ const cameraKeyframeSchema = new mongoose.Schema({
 
 const sectionSchema = new mongoose.Schema({
   order: { type: Number, required: true },
-  type: {
-    type: String,
-    enum: ['hero', 'text', 'split', 'fullscreen', 'outro'],
-    required: true,
-  },
+    type: {
+      type: String,
+      enum: ['hero', 'text', 'split', 'fullscreen', 'chapter', 'quote', 'whisper', 'outro'],
+      required: true,
+    },
   headline: { type: String, trim: true },
   body: { type: String },
   backgroundImage: { type: String },
